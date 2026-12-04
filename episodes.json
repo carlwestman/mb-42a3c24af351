@@ -1,0 +1,1115 @@
+{
+  "schema": 1,
+  "episodes": [
+    {
+      "schema": 1,
+      "date": "2026-12-04",
+      "guid": "morning-markets-2026-12-04",
+      "title": "Morning Markets \u2014 Friday, 4 December 2026",
+      "summary": "Spoken synthesis of the Friday, 4 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "4:50",
+      "duration_s": 290.2,
+      "bytes": 4643712,
+      "sha256": "fc37964eed95aff14f0b5fe18c551c07d081571fa458e079b45dbdb2265469fb",
+      "words": 861,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "macro",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "charts",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-12-04"
+        }
+      ],
+      "generated_at": "2026-12-04T07:48:11+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-12-03",
+      "guid": "morning-markets-2026-12-03",
+      "title": "Morning Markets \u2014 Thursday, 3 December 2026",
+      "summary": "Spoken synthesis of the Thursday, 3 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:07",
+      "duration_s": 306.5,
+      "bytes": 4904448,
+      "sha256": "3010348be6b55e1f948fa7e41ea5e71460bc8582cd45fb5d7300fbdd03887d82",
+      "words": 885,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "macro",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "charts",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-12-03"
+        }
+      ],
+      "generated_at": "2026-12-03T07:47:51+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-12-02",
+      "guid": "morning-markets-2026-12-02",
+      "title": "Morning Markets \u2014 Wednesday, 2 December 2026",
+      "summary": "Spoken synthesis of the Wednesday, 2 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:39",
+      "duration_s": 338.9,
+      "bytes": 5422080,
+      "sha256": "8bdae55b99b85c5731a17e18198ce3be64d93501bef26be4ee1d9861a4b3d54d",
+      "words": 988,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "macro",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "charts",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-12-02"
+        }
+      ],
+      "generated_at": "2026-12-02T07:49:04+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-12-01",
+      "guid": "morning-markets-2026-12-01",
+      "title": "Morning Markets \u2014 Tuesday, 1 December 2026",
+      "summary": "Spoken synthesis of the Tuesday, 1 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:28",
+      "duration_s": 328.2,
+      "bytes": 5250816,
+      "sha256": "022f8c813ecaa23ea86abebec811fdc34806d0c57fc55e4bf2f42d541b29f098",
+      "words": 962,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "macro",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "charts",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-12-01"
+        }
+      ],
+      "generated_at": "2026-12-01T07:48:44+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-30",
+      "guid": "morning-markets-2026-11-30",
+      "title": "Morning Markets \u2014 Monday, 30 November 2026",
+      "summary": "Spoken synthesis of the Monday, 30 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:00",
+      "duration_s": 299.5,
+      "bytes": 4792704,
+      "sha256": "4c5cb0b6c17d24e69bd2a394cb2a30f61c9bc332ab7e3061ed88284f5f27a3b5",
+      "words": 873,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-30"
+        }
+      ],
+      "generated_at": "2026-11-30T07:48:21+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-27",
+      "guid": "morning-markets-2026-11-27",
+      "title": "Morning Markets \u2014 Friday, 27 November 2026",
+      "summary": "Spoken synthesis of the Friday, 27 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:22",
+      "duration_s": 321.7,
+      "bytes": 5147520,
+      "sha256": "8ba3da203bb412ac52060d18af93b79f580ab0c8e6b650631ca792590655db9f",
+      "words": 900,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-27"
+        }
+      ],
+      "generated_at": "2026-11-27T07:49:21+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-26",
+      "guid": "morning-markets-2026-11-26",
+      "title": "Morning Markets \u2014 Thursday, 26 November 2026",
+      "summary": "Spoken synthesis of the Thursday, 26 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:20",
+      "duration_s": 319.9,
+      "bytes": 5118720,
+      "sha256": "a25713e68944c10e4b4633465a1c97fa97a7936110b4bd40ea93ae4297c1b37b",
+      "words": 932,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-26"
+        }
+      ],
+      "generated_at": "2026-11-26T07:49:31+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-25",
+      "guid": "morning-markets-2026-11-25",
+      "title": "Morning Markets \u2014 Wednesday, 25 November 2026",
+      "summary": "Spoken synthesis of the Wednesday, 25 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:52",
+      "duration_s": 352.0,
+      "bytes": 5632128,
+      "sha256": "f97f7a86291a95bdae819ae7f62060c79b3f3e7fdc9625ae3fc4cc978e8c71a5",
+      "words": 987,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-25"
+        }
+      ],
+      "generated_at": "2026-11-25T07:48:17+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-24",
+      "guid": "morning-markets-2026-11-24",
+      "title": "Morning Markets \u2014 Tuesday, 24 November 2026",
+      "summary": "Spoken synthesis of the Tuesday, 24 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:19",
+      "duration_s": 319.4,
+      "bytes": 5111040,
+      "sha256": "c941498054d398101d77dfe95c0a19677c2f4e825e7fe2e9ea5bfa45d5479263",
+      "words": 892,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-24"
+        }
+      ],
+      "generated_at": "2026-11-24T07:49:03+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-23",
+      "guid": "morning-markets-2026-11-23",
+      "title": "Morning Markets \u2014 Monday, 23 November 2026",
+      "summary": "Spoken synthesis of the Monday, 23 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:29",
+      "duration_s": 328.8,
+      "bytes": 5260032,
+      "sha256": "1318656a6f4b84f5a71da42c23e2132c83d0e6b28f71154703866d943ebaad22",
+      "words": 910,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-20"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-23"
+        }
+      ],
+      "generated_at": "2026-11-23T07:48:28+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-20",
+      "guid": "morning-markets-2026-11-20",
+      "title": "Morning Markets \u2014 Friday, 20 November 2026",
+      "summary": "Spoken synthesis of the Friday, 20 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:13",
+      "duration_s": 313.3,
+      "bytes": 5012352,
+      "sha256": "d18a03c195d11be0e353ac16380dc3c57818d1bb72914bf80fe1671a9f593d0d",
+      "words": 911,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-20"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-20"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-19"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-20"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-20"
+        }
+      ],
+      "generated_at": "2026-11-20T07:49:01+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-19",
+      "guid": "morning-markets-2026-11-19",
+      "title": "Morning Markets \u2014 Thursday, 19 November 2026",
+      "summary": "Spoken synthesis of the Thursday, 19 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "4:55",
+      "duration_s": 294.8,
+      "bytes": 4717056,
+      "sha256": "908dbfcb2cd8df0c5c9a32ee51815a2604218df5c9976d57e1885055c6c54e69",
+      "words": 812,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-19"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-19"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-17"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-19"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-19"
+        }
+      ],
+      "generated_at": "2026-11-19T07:48:38+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-18",
+      "guid": "morning-markets-2026-11-18",
+      "title": "Morning Markets \u2014 Wednesday, 18 November 2026",
+      "summary": "Spoken synthesis of the Wednesday, 18 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:44",
+      "duration_s": 343.5,
+      "bytes": 5496192,
+      "sha256": "947a08c607b11351c88f83fce787d7328faa163254b6d83b694bf2fdb47b8b65",
+      "words": 993,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-18"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-18"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-17"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-18"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-18"
+        }
+      ],
+      "generated_at": "2026-11-18T07:49:31+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-17",
+      "guid": "morning-markets-2026-11-17",
+      "title": "Morning Markets \u2014 Tuesday, 17 November 2026",
+      "summary": "Spoken synthesis of the Tuesday, 17 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:01",
+      "duration_s": 301.3,
+      "bytes": 4820352,
+      "sha256": "9288522973bb14c31081f8ee8ab0c9a38d636261c85ced4711441d372106cda3",
+      "words": 874,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-17"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-17"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-17"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-17"
+        }
+      ],
+      "generated_at": "2026-11-17T07:48:48+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-16",
+      "guid": "morning-markets-2026-11-16",
+      "title": "Morning Markets \u2014 Monday, 16 November 2026",
+      "summary": "Spoken synthesis of the Monday, 16 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:36",
+      "duration_s": 335.6,
+      "bytes": 5369856,
+      "sha256": "6d9ed844d3471623f5ad144099c905a0d628e3502361a48b10a55b46e06c0649",
+      "words": 999,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-16"
+        }
+      ],
+      "generated_at": "2026-11-16T07:49:10+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-13",
+      "guid": "morning-markets-2026-11-13",
+      "title": "Morning Markets \u2014 Friday, 13 November 2026",
+      "summary": "Spoken synthesis of the Friday, 13 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "4:59",
+      "duration_s": 298.8,
+      "bytes": 4781568,
+      "sha256": "ba41971e57560c317ed8201050d7da4cb21d7cd160e4b433f60f73e69475584b",
+      "words": 840,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-12"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-13"
+        }
+      ],
+      "generated_at": "2026-11-13T07:49:27+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-11",
+      "guid": "morning-markets-2026-11-11",
+      "title": "Morning Markets \u2014 Wednesday, 11 November 2026",
+      "summary": "Spoken synthesis of the Wednesday, 11 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:20",
+      "duration_s": 320.4,
+      "bytes": 5125632,
+      "sha256": "f87805f5f1529a3054edc9227f49ba7e1bfe6a78cb97ebb7cf0cb36d51ec98b0",
+      "words": 883,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-11"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-11"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-11"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-11"
+        }
+      ],
+      "generated_at": "2026-11-11T07:49:17+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-10",
+      "guid": "morning-markets-2026-11-10",
+      "title": "Morning Markets \u2014 Tuesday, 10 November 2026",
+      "summary": "Spoken synthesis of the Tuesday, 10 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:22",
+      "duration_s": 322.5,
+      "bytes": 5159424,
+      "sha256": "327391fb396d0c2ebe9635cabb7dea7ce54ffc606cde6ab978c41d056b439f40",
+      "words": 912,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-10"
+        }
+      ],
+      "generated_at": "2026-11-10T07:48:50+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-09",
+      "guid": "morning-markets-2026-11-09",
+      "title": "Morning Markets \u2014 Monday, 9 November 2026",
+      "summary": "Spoken synthesis of the Monday, 9 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:26",
+      "duration_s": 326.4,
+      "bytes": 5223168,
+      "sha256": "0f3e715165936f762bb796343ccad37381db62bfd2c24553adfb994163414bf7",
+      "words": 938,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-06"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-09"
+        }
+      ],
+      "generated_at": "2026-11-09T07:49:06+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-06",
+      "guid": "morning-markets-2026-11-06",
+      "title": "Morning Markets \u2014 Friday, 6 November 2026",
+      "summary": "Spoken synthesis of the Friday, 6 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:42",
+      "duration_s": 342.3,
+      "bytes": 5476224,
+      "sha256": "39a87a8d55b74453be85f2beb8703f7aa7fbbc8fd6518c07cc56af6121a669cd",
+      "words": 971,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-06"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-06"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-05"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-06"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-06"
+        }
+      ],
+      "generated_at": "2026-11-06T07:50:01+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-05",
+      "guid": "morning-markets-2026-11-05",
+      "title": "Morning Markets \u2014 Thursday, 5 November 2026",
+      "summary": "Spoken synthesis of the Thursday, 5 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:40",
+      "duration_s": 339.9,
+      "bytes": 5438592,
+      "sha256": "1b72f1b699e00209fe044b8254dafb0a9283288335ab887b3089c6c959f9b979",
+      "words": 1000,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-05"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-05"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-04"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-05"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-05"
+        }
+      ],
+      "generated_at": "2026-11-05T07:49:10+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-04",
+      "guid": "morning-markets-2026-11-04",
+      "title": "Morning Markets \u2014 Wednesday, 4 November 2026",
+      "summary": "Spoken synthesis of the Wednesday, 4 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:27",
+      "duration_s": 326.8,
+      "bytes": 5228544,
+      "sha256": "072ad5110521076dec6d158703e6d63b6ae5dfe45c802c7e13f52ccc5199fbbb",
+      "words": 932,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-04"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-04"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-02"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-04"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-04"
+        }
+      ],
+      "generated_at": "2026-11-04T06:50:46+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-03",
+      "guid": "morning-markets-2026-11-03",
+      "title": "Morning Markets \u2014 Tuesday, 3 November 2026",
+      "summary": "Spoken synthesis of the Tuesday, 3 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "4:38",
+      "duration_s": 278.1,
+      "bytes": 4449408,
+      "sha256": "38a190a7f5b5238f456748337f1568de341cdad481d886a43f515b4067a471a6",
+      "words": 822,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-03"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-03"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-11-02"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-03"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-03"
+        }
+      ],
+      "generated_at": "2026-11-03T06:49:56+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-11-02",
+      "guid": "morning-markets-2026-11-02",
+      "title": "Morning Markets \u2014 Monday, 2 November 2026",
+      "summary": "Spoken synthesis of the Monday, 2 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:24",
+      "duration_s": 324.4,
+      "bytes": 5190528,
+      "sha256": "69ae332237e27390b62b913ac8f274d761dd41dd621f0b67ba269246b63ad0c0",
+      "words": 918,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-11-02"
+        },
+        {
+          "id": "macro",
+          "date": "2026-11-02"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-10-30"
+        },
+        {
+          "id": "charts",
+          "date": "2026-11-02"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-11-02"
+        }
+      ],
+      "generated_at": "2026-11-02T06:52:28+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-10-30",
+      "guid": "morning-markets-2026-10-30",
+      "title": "Morning Markets \u2014 Friday, 30 October 2026",
+      "summary": "Spoken synthesis of the Friday, 30 October 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:26",
+      "duration_s": 325.9,
+      "bytes": 5214336,
+      "sha256": "eb51e6d386380db146584064587f23552ae02fa3f5a0fb6a160d2af4d0bde9ae",
+      "words": 910,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-10-30"
+        },
+        {
+          "id": "macro",
+          "date": "2026-10-30"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-10-29"
+        },
+        {
+          "id": "charts",
+          "date": "2026-10-30"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-10-30"
+        }
+      ],
+      "generated_at": "2026-10-30T06:51:41+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-10-29",
+      "guid": "morning-markets-2026-10-29",
+      "title": "Morning Markets \u2014 Thursday, 29 October 2026",
+      "summary": "Spoken synthesis of the Thursday, 29 October 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:02",
+      "duration_s": 301.9,
+      "bytes": 4829952,
+      "sha256": "aa18947b6c03da03a8afd77540f77ec58327edf2f92b477a4822966cf4facdb2",
+      "words": 859,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-10-29"
+        },
+        {
+          "id": "macro",
+          "date": "2026-10-29"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-10-27"
+        },
+        {
+          "id": "charts",
+          "date": "2026-10-29"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-10-29"
+        }
+      ],
+      "generated_at": "2026-10-29T06:50:18+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-10-28",
+      "guid": "morning-markets-2026-10-28",
+      "title": "Morning Markets \u2014 Wednesday, 28 October 2026",
+      "summary": "Spoken synthesis of the Wednesday, 28 October 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "4:48",
+      "duration_s": 288.0,
+      "bytes": 4607616,
+      "sha256": "63ed2fd3fa48151b92a5f8523bacd2a1dbe32ee3c58e99dad62f1dcf2d8abeb9",
+      "words": 788,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-10-28"
+        },
+        {
+          "id": "macro",
+          "date": "2026-10-28"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-10-27"
+        },
+        {
+          "id": "charts",
+          "date": "2026-10-28"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-10-28"
+        }
+      ],
+      "generated_at": "2026-10-28T06:51:03+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-10-27",
+      "guid": "morning-markets-2026-10-27",
+      "title": "Morning Markets \u2014 Tuesday, 27 October 2026",
+      "summary": "Spoken synthesis of the Tuesday, 27 October 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "4:41",
+      "duration_s": 281.5,
+      "bytes": 4503936,
+      "sha256": "c9deb2289b098c8cb2f44319b7e0ba9cf88335d4786b8a4ab86fb148ddc543a0",
+      "words": 807,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-10-27"
+        },
+        {
+          "id": "macro",
+          "date": "2026-10-27"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-10-26"
+        },
+        {
+          "id": "charts",
+          "date": "2026-10-27"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-10-27"
+        }
+      ],
+      "generated_at": "2026-10-27T06:51:00+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-10-26",
+      "guid": "morning-markets-2026-10-26",
+      "title": "Morning Markets \u2014 Monday, 26 October 2026",
+      "summary": "Spoken synthesis of the Monday, 26 October 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "4:56",
+      "duration_s": 296.3,
+      "bytes": 4740480,
+      "sha256": "e58f93cd1b4f07bbe7ea4004b649e023465a6ac7462443f5cded08aa16cbdf97",
+      "words": 863,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-10-26"
+        },
+        {
+          "id": "macro",
+          "date": "2026-10-26"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-10-23"
+        },
+        {
+          "id": "charts",
+          "date": "2026-10-26"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-10-26"
+        }
+      ],
+      "generated_at": "2026-10-26T06:51:30+00:00"
+    },
+    {
+      "schema": 1,
+      "date": "2026-10-23",
+      "guid": "morning-markets-2026-10-23",
+      "title": "Morning Markets \u2014 Friday, 23 October 2026",
+      "summary": "Spoken synthesis of the Friday, 23 October 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.",
+      "duration": "5:07",
+      "duration_s": 307.4,
+      "bytes": 4917888,
+      "sha256": "9da6b9d52714ba8b666fd4ca6ac6be01f6c90dc973e8a2817316a8beec914c50",
+      "words": 854,
+      "voice": "onyx",
+      "tts_model": "gpt-4o-mini-tts",
+      "sources": [
+        {
+          "id": "news",
+          "date": "2026-10-23"
+        },
+        {
+          "id": "macro",
+          "date": "2026-10-23"
+        },
+        {
+          "id": "intermarket",
+          "date": "2026-10-22"
+        },
+        {
+          "id": "charts",
+          "date": "2026-10-23"
+        },
+        {
+          "id": "playbook",
+          "date": "2026-10-23"
+        }
+      ],
+      "generated_at": "2026-10-23T06:51:44+00:00"
+    }
+  ]
+}
