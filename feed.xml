@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Morning Markets</title>
+    <link>https://carlwestman.github.io/mb-42a3c24af351/</link>
+    <description>A five-minute spoken synthesis of the morning market products — news, macro regime, intermarket tape, chart structure and the day's playbook — recorded every weekday before the European open. Private feed; not for distribution.</description>
+    <language>en-us</language>
+    <copyright>© Carl Westman</copyright>
+    <lastBuildDate>Fri, 11 Dec 2026 08:47:49 +0100</lastBuildDate>
+    <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://carlwestman.github.io/mb-42a3c24af351/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Carl Westman</itunes:author>
+    <itunes:summary>A five-minute spoken synthesis of the morning market products — news, macro regime, intermarket tape, chart structure and the day's playbook — recorded every weekday before the European open. Private feed; not for distribution.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Carl Westman</itunes:name>
+      <itunes:email>carl@wsvc.se</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://carlwestman.github.io/mb-42a3c24af351/cover.png"/>
+    <itunes:category text="Business">
+      <itunes:category text="Investing"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <googleplay:block xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0">yes</googleplay:block>
+    <item>
+      <title>Morning Markets — Friday, 11 December 2026</title>
+      <description>Spoken synthesis of the Friday, 11 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Friday, 11 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-12-11.mp3" length="4732416" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-12-11</guid>
+      <itunes:duration>4:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Thursday, 10 December 2026</title>
+      <description>Spoken synthesis of the Thursday, 10 December 2026 morning products: Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Thursday, 10 December 2026 morning products: Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-12-10.mp3" length="5010816" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-12-10</guid>
+      <itunes:duration>5:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Wednesday, 9 December 2026</title>
+      <description>Spoken synthesis of the Wednesday, 9 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Wednesday, 9 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-12-09.mp3" length="4854144" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-12-09</guid>
+      <itunes:duration>5:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Tuesday, 8 December 2026</title>
+      <description>Spoken synthesis of the Tuesday, 8 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Tuesday, 8 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-12-08.mp3" length="4987008" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-12-08</guid>
+      <itunes:duration>5:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Monday, 7 December 2026</title>
+      <description>Spoken synthesis of the Monday, 7 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Monday, 7 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-12-07.mp3" length="5146368" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-12-07</guid>
+      <itunes:duration>5:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Friday, 4 December 2026</title>
+      <description>Spoken synthesis of the Friday, 4 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Friday, 4 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-12-04.mp3" length="4643712" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-12-04</guid>
+      <itunes:duration>4:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Thursday, 3 December 2026</title>
+      <description>Spoken synthesis of the Thursday, 3 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Thursday, 3 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-12-03.mp3" length="4904448" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-12-03</guid>
+      <itunes:duration>5:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Wednesday, 2 December 2026</title>
+      <description>Spoken synthesis of the Wednesday, 2 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Wednesday, 2 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-12-02.mp3" length="5422080" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-12-02</guid>
+      <itunes:duration>5:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Tuesday, 1 December 2026</title>
+      <description>Spoken synthesis of the Tuesday, 1 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Tuesday, 1 December 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-12-01.mp3" length="5250816" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-12-01</guid>
+      <itunes:duration>5:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Monday, 30 November 2026</title>
+      <description>Spoken synthesis of the Monday, 30 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Monday, 30 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-30.mp3" length="4792704" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-30</guid>
+      <itunes:duration>5:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Friday, 27 November 2026</title>
+      <description>Spoken synthesis of the Friday, 27 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Friday, 27 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Fri, 27 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-27.mp3" length="5147520" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-27</guid>
+      <itunes:duration>5:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Thursday, 26 November 2026</title>
+      <description>Spoken synthesis of the Thursday, 26 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Thursday, 26 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Thu, 26 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-26.mp3" length="5118720" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-26</guid>
+      <itunes:duration>5:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Wednesday, 25 November 2026</title>
+      <description>Spoken synthesis of the Wednesday, 25 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Wednesday, 25 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Wed, 25 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-25.mp3" length="5632128" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-25</guid>
+      <itunes:duration>5:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Tuesday, 24 November 2026</title>
+      <description>Spoken synthesis of the Tuesday, 24 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Tuesday, 24 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Tue, 24 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-24.mp3" length="5111040" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-24</guid>
+      <itunes:duration>5:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Monday, 23 November 2026</title>
+      <description>Spoken synthesis of the Monday, 23 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Monday, 23 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Mon, 23 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-23.mp3" length="5260032" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-23</guid>
+      <itunes:duration>5:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Friday, 20 November 2026</title>
+      <description>Spoken synthesis of the Friday, 20 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Friday, 20 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Fri, 20 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-20.mp3" length="5012352" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-20</guid>
+      <itunes:duration>5:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Thursday, 19 November 2026</title>
+      <description>Spoken synthesis of the Thursday, 19 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Thursday, 19 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Thu, 19 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-19.mp3" length="4717056" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-19</guid>
+      <itunes:duration>4:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Wednesday, 18 November 2026</title>
+      <description>Spoken synthesis of the Wednesday, 18 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Wednesday, 18 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Wed, 18 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-18.mp3" length="5496192" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-18</guid>
+      <itunes:duration>5:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Tuesday, 17 November 2026</title>
+      <description>Spoken synthesis of the Tuesday, 17 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Tuesday, 17 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Tue, 17 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-17.mp3" length="4820352" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-17</guid>
+      <itunes:duration>5:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Monday, 16 November 2026</title>
+      <description>Spoken synthesis of the Monday, 16 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Monday, 16 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Mon, 16 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-16.mp3" length="5369856" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-16</guid>
+      <itunes:duration>5:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Friday, 13 November 2026</title>
+      <description>Spoken synthesis of the Friday, 13 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Friday, 13 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Fri, 13 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-13.mp3" length="4781568" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-13</guid>
+      <itunes:duration>4:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Wednesday, 11 November 2026</title>
+      <description>Spoken synthesis of the Wednesday, 11 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Wednesday, 11 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Wed, 11 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-11.mp3" length="5125632" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-11</guid>
+      <itunes:duration>5:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Tuesday, 10 November 2026</title>
+      <description>Spoken synthesis of the Tuesday, 10 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Tuesday, 10 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Tue, 10 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-10.mp3" length="5159424" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-10</guid>
+      <itunes:duration>5:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Monday, 9 November 2026</title>
+      <description>Spoken synthesis of the Monday, 9 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Monday, 9 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Mon, 09 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-09.mp3" length="5223168" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-09</guid>
+      <itunes:duration>5:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Friday, 6 November 2026</title>
+      <description>Spoken synthesis of the Friday, 6 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Friday, 6 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Fri, 06 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-06.mp3" length="5476224" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-06</guid>
+      <itunes:duration>5:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Thursday, 5 November 2026</title>
+      <description>Spoken synthesis of the Thursday, 5 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Thursday, 5 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Thu, 05 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-05.mp3" length="5438592" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-05</guid>
+      <itunes:duration>5:40</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Wednesday, 4 November 2026</title>
+      <description>Spoken synthesis of the Wednesday, 4 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Wednesday, 4 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Wed, 04 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-04.mp3" length="5228544" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-04</guid>
+      <itunes:duration>5:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Tuesday, 3 November 2026</title>
+      <description>Spoken synthesis of the Tuesday, 3 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Tuesday, 3 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Tue, 03 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-03.mp3" length="4449408" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-03</guid>
+      <itunes:duration>4:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Monday, 2 November 2026</title>
+      <description>Spoken synthesis of the Monday, 2 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Monday, 2 November 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Mon, 02 Nov 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-11-02.mp3" length="5190528" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-11-02</guid>
+      <itunes:duration>5:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morning Markets — Friday, 30 October 2026</title>
+      <description>Spoken synthesis of the Friday, 30 October 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</description>
+      <itunes:summary>Spoken synthesis of the Friday, 30 October 2026 morning products: Market News, Macro Dashboard, Morning Intermarket, Chart Analysis, Daily Playbook.</itunes:summary>
+      <pubDate>Fri, 30 Oct 2026 06:45:00 +0100</pubDate>
+      <enclosure url="https://carlwestman.github.io/mb-42a3c24af351/episodes/2026-10-30.mp3" length="5214336" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-markets-2026-10-30</guid>
+      <itunes:duration>5:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
